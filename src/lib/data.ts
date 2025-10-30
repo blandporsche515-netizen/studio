@@ -144,32 +144,277 @@ export const courses: Course[] = [
     image: 'course-deep-dive',
     totalWeeks: 52,
     weeks: [
-        ...foundationWeeks,
-        // Weeks 11-52 would be populated here
-        {
-            week: 11,
-            title: "Gratitude as a Game-Changer",
-            description: "What you appreciate multiplies — start a daily gratitude practice.",
-            audioUrl: "/audio/placeholder.mp3",
-            workbookUrl: "/workbooks/placeholder.pdf",
-            prompts: ["List 5 things you’re thankful for today.", "Notice how this shifts your mood and focus."]
-        },
-        {
-            week: 12,
-            title: "Own Your Finances",
-            description: "Money talks. Make sure you’re fluent in your own future.",
-            audioUrl: "/audio/placeholder.mp3",
-            workbookUrl: "/workbooks/placeholder.pdf",
-            prompts: ["Track your spending this week.", "List 3 ways to increase income or reduce waste."]
-        },
-        {
-            week: 13,
-            title: "Mindful Living",
-            description: "Every action matters. Live conscious, not automatic.",
-            audioUrl: "/audio/placeholder.mp3",
-            workbookUrl: "/workbooks/placeholder.pdf",
-            prompts: ["Notice 3 moments of mindless behavior today.", "Replace them with mindful alternatives."]
-        }
+      ...foundationWeeks,
+      {
+        week: 11,
+        title: "Gratitude as a Game-Changer",
+        description: "What you appreciate multiplies — start a daily gratitude practice.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["List 5 things you’re thankful for today.", "Notice how this shifts your mood and focus."]
+      },
+      {
+        week: 12,
+        title: "Own Your Finances",
+        description: "Money talks. Make sure you’re fluent in your own future.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["Track your spending this week.", "List 3 ways to increase income or reduce waste."]
+      },
+      {
+        week: 13,
+        title: "Mindful Living",
+        description: "Every action matters. Live conscious, not automatic.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["Notice 3 moments of mindless behavior today.", "Replace them with mindful alternatives."]
+      },
+      {
+        week: 14,
+        title: "Self-Care Isn’t Selfish",
+        description: "Refuel to perform. Body, mind, and spirit need attention.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["List 3 self-care actions to implement this week.", "Schedule them in your calendar."]
+      },
+      {
+        week: 15,
+        title: "Learn to Say No",
+        description: "No is a complete sentence. Protect your energy.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["Identify one thing to say no to this week.", "Plan how to assertively communicate it."]
+      },
+      {
+        week: 16,
+        title: "Time is Your Asset",
+        description: "You cannot buy more. Spend wisely.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["Track how you spend your time today.", "Find 1 area to reclaim for growth."]
+      },
+      {
+        week: 17,
+        title: "Authentic Communication",
+        description: "Speak truth with respect — your voice matters.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["Notice 1 conversation where you held back.", "Plan how to express authentically next time."]
+      },
+      {
+        week: 18,
+        title: "Handle Conflict with Grace",
+        description: "Conflict is inevitable — how you respond defines you.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["Recall a recent conflict.", "List ways you could have handled it better."]
+      },
+      {
+        week: 19,
+        title: "Forgive and Move Forward",
+        description: "Holding grudges holds you back — forgiveness frees you.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["Write down one person or event to forgive.", "Reflect on the freedom you’ll gain."]
+      },
+      {
+        week: 20,
+        title: "Celebrate Small Wins",
+        description: "Every step forward counts — honor your progress.",
+        audioUrl: "/audio/placeholder.mp3",
+        workbookUrl: "/workbooks/placeholder.pdf",
+        prompts: ["List 3 achievements this week.", "Reward yourself intentionally."]
+      },
+      {
+        week: 21,
+        title: 'Build Emotional Resilience',
+        description: 'Bounce back stronger — adversity is your gym.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'Identify a past setback you overcame.',
+          'List strategies that helped you recover.',
+        ],
+      },
+      {
+        week: 22,
+        title: 'Vision Board Your Life',
+        description: 'See it, believe it, achieve it.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'Create a simple vision board for this year.',
+          'Highlight 3 goals that excite you the most.',
+        ],
+      },
+      {
+        week: 23,
+        title: 'Morning Ritual Mastery',
+        description: 'Own your mornings, own your life.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'Design a 30-minute morning routine.',
+          'Commit to practicing it every day this week.',
+        ],
+      },
+      {
+        week: 24,
+        title: 'Evening Reflection',
+        description: 'Your nights define your next day — review and reset.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Write down 3 lessons learned today.', 'Plan one improvement for tomorrow.'],
+      },
+      {
+        week: 25,
+        title: 'Digital Detox',
+        description: 'Control tech, don’t let it control you.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'Identify one app you can limit this week.',
+          'Track how much time you spend online daily.',
+        ],
+      },
+      {
+        week: 26,
+        title: 'Gracious Networking',
+        description: 'Your circle determines your altitude — network with purpose.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'List 3 people to connect with this week.',
+          'Write down how you’ll add value to them.',
+        ],
+      },
+      {
+        week: 27,
+        title: 'The Art of Listening',
+        description: 'Listening is leadership — hear to understand, not reply.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'Practice active listening in one conversation daily.',
+          'Reflect on how it changes your interactions.',
+        ],
+      },
+      {
+        week: 28,
+        title: 'Self-Discipline Challenge',
+        description: 'Consistency beats motivation every time.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Pick one habit to do daily without fail.', 'Track completion and reflect on results.'],
+      },
+      {
+        week: 29,
+        title: 'Gratitude Letters',
+        description: 'Express thanks — it strengthens connections and mindset.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'Write one gratitude letter to someone this week.',
+          'Notice how it impacts your relationship.',
+        ],
+      },
+      {
+        week: 30,
+        title: 'Financial Vision',
+        description: 'Money isn’t the goal — freedom is.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Write down your income goals for the next year.', 'Plan 2 actionable steps to reach them.'],
+      },
+      {
+        week: 31,
+        title: 'Mastering Priorities',
+        description: 'Focus on what moves the needle, not what’s urgent.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'List 3 tasks that will impact your life the most.',
+          'Schedule time to complete them first.',
+        ],
+      },
+      {
+        week: 32,
+        title: 'Energy Audit',
+        description: 'Track what drains or fuels you.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Notice energy highs and lows daily.', 'Adjust schedule to maximize productive energy.'],
+      },
+      {
+        week: 33,
+        title: 'Body in Motion',
+        description: 'Your health dictates your performance — move daily.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Plan 3 workouts for the week.', 'Record progress and energy levels.'],
+      },
+      {
+        week: 34,
+        title: 'Mindful Eating',
+        description: 'Fuel your body, feed your mind.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Track your meals this week.', 'Notice how food affects mood and energy.'],
+      },
+      {
+        week: 35,
+        title: 'Eliminate Energy Vampires',
+        description: 'People who drain you are slowing your rise.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'Identify one person or habit that drains you.',
+          'Set boundaries or distance to protect your energy.',
+        ],
+      },
+      {
+        week: 36,
+        title: 'Deep Work Mastery',
+        description: 'Focus without distraction is your superpower.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Pick one important project.', 'Block 2–3 hours daily to work deeply on it.'],
+      },
+      {
+        week: 37,
+        title: 'Confidence Blueprint',
+        description: 'Confidence isn’t born, it’s built.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: [
+          'List 3 achievements that make you proud.',
+          'Use them as reminders when self-doubt creeps in.',
+        ],
+      },
+      {
+        week: 38,
+        title: 'Strategic Goal-Setting',
+        description: 'Big dreams need clear, measurable steps.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Set 1 major goal for the next 90 days.', 'Break it down into weekly milestones.'],
+      },
+      {
+        week: 39,
+        title: 'Stress Management Techniques',
+        description: 'Stress is inevitable, mastery is optional.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['Identify your top stressors.', 'Apply one technique daily to reduce stress.'],
+      },
+      {
+        week: 40,
+        title: 'Celebrate Progress',
+        description: 'Reflection + celebration = motivation + momentum.',
+        audioUrl: '/audio/placeholder.mp3',
+        workbookUrl: '/workbooks/placeholder.pdf',
+        prompts: ['List 5 achievements from the past month.', 'Reward yourself for your progress.'],
+      },
     ],
   },
 ];
