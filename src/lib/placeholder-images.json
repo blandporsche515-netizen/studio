@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "course-foundation",
+      "description": "Cover image for the 10-week foundation course.",
+      "imageUrl": "https://images.unsplash.com/photo-1615098270177-e2db45986811?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMGdvbGR8ZW58MHx8fHwxNzYxODUwNDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract gold"
+    },
+    {
+      "id": "course-deep-dive",
+      "description": "Cover image for the 52-week deep dive course.",
+      "imageUrl": "https://images.unsplash.com/photo-1526289034009-0240ddb68ce3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXJrJTIwcGF0dGVybnxlbnwwfHx8fDE3NjE3NDU2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark pattern"
+    }
+  ]
 }
