@@ -11,59 +11,81 @@ export type Course = {
     description: string;
     audioUrl: string;
     workbookUrl: string;
+    prompts: string[];
   }[];
 };
 
-export const courses: Course[] = [
+const foundationWeeks = [
   {
-    id: 'foundation',
-    title: '10-Week Foundation',
-    description: 'Build the essential groundwork for personal and professional mastery.',
-    image: 'course-foundation',
-    totalWeeks: 10,
-    weeks: Array.from({ length: 10 }, (_, i) => ({
-      week: i + 1,
-      title: `Week ${i + 1}: The Pillar of Self`,
-      description: `An introduction to the core principles of self-awareness and personal accountability. This week sets the stage for your transformative journey.`,
-      audioUrl: '/audio/placeholder.mp3',
-      workbookUrl: '/workbooks/placeholder.pdf',
-    })),
+    week: 1,
+    title: "Wake Up to Your Truth",
+    description: "Stop lying to yourself — the healing starts where honesty begins.",
+    audioUrl: "/audio/placeholder.mp3",
+    workbookUrl: "/workbooks/placeholder.pdf",
+    prompts: [
+      "List 5 areas in your life where you have been avoiding truth.",
+      "What truth are you ready to face?"
+    ]
   },
   {
-    id: 'deep-dive',
-    title: '52-Week Deep Dive',
-    description: 'A year-long intensive to cultivate discipline, legacy, and leadership.',
-    image: 'course-deep-dive',
-    totalWeeks: 52,
-    weeks: Array.from({ length: 52 }, (_, i) => ({
-      week: i + 1,
-      title: `Week ${i + 1}: Advanced Principles`,
-      description: `Explore advanced concepts in leadership, financial literacy, and community building to solidify your legacy.`,
-      audioUrl: '/audio/placeholder.mp3',
-      workbookUrl: '/workbooks/placeholder.pdf',
-    })),
-  },
-];
-
-export const challenges = [
-  {
-    id: 1,
-    title: 'Digital Detox',
-    description: 'Spend 24 hours completely disconnected from all digital devices to foster presence and mental clarity.',
+    week: 2,
+    title: "Master Your Mindset",
+    description: "Your thoughts dictate your reality; reprogram what no longer serves you.",
+    audioUrl: "/audio/placeholder.mp3",
+    workbookUrl: "/workbooks/placeholder.pdf",
+    prompts: [
+      "Identify 3 recurring negative thoughts.",
+      "Rewrite them as empowering statements."
+    ]
   },
   {
-    id: 2,
-    title: 'Mindful Morning',
-    description: 'Start each day this week with 15 minutes of meditation or journaling before checking any notifications.',
+    week: 3,
+    title: "Own Your Emotions",
+    description: "Emotions are signals, not shackles — feel, process, and grow.",
+    audioUrl: "/audio/placeholder.mp3",
+    workbookUrl: "/workbooks/placeholder.pdf",
+    prompts: [
+      "Which emotion comes up the most? Why?",
+      "How can you respond instead of react?"
+    ]
   },
   {
-    id: 3,
-    title: 'Community Service',
-    description: 'Dedicate at least 3 hours this week to serving your local community in a meaningful way.',
+    week: 4,
+    title: "Set Boundaries Like a Boss",
+    description: "Protect your energy. If it drains you, it’s out.",
+    audioUrl: "/audio/placeholder.mp3",
+    workbookUrl: "/workbooks/placeholder.pdf",
+    prompts: [
+      "Write down one boundary you’ve been avoiding.",
+      "List the action steps to enforce it."
+    ]
   },
   {
-    id: 4,
-    title: 'Physical Endurance',
-    description: 'Complete a physical challenge that pushes your limits, such as a 10k run or a rigorous new workout routine.',
+    week: 5,
+    title: "Declutter Your Life",
+    description: "Clear space, clear mind — physical and mental detox.",
+    audioUrl: "/audio/placeholder.mp3",
+    workbookUrl: "/workbooks/placeholder.pdf",
+    prompts: [
+      "Identify 3 possessions or habits weighing you down.",
+      "Plan a removal/replacement strategy."
+    ]
   },
-];
+  {
+    week: 6,
+    title: "Build Powerful Routines",
+    description: "Your daily rituals are the architecture of your life.",
+    audioUrl: "/audio/placeholder.mp3",
+    workbookUrl: "/workbooks/placeholder.pdf",
+    prompts: [
+      "List current routines that empower you.",
+      "Replace one unhelpful habit with a positive one."
+    ]
+  },
+  {
+    week: 7,
+    title: "Invest in Yourself",
+    description: "Education, health, relationships — your ROI is infinite.",
+    audioUrl: "/audio/placeholder.mp3",
+    workbookUrl: "/workbooks/placeholder.pdf",
+    prompts
